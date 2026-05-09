@@ -1,0 +1,19 @@
+{
+  "name": "mydeen-toyshop",
+  "version": "1.0.0",
+  "description": "Premium Toy Store with Firebase Integration",
+  "main": "app.js",
+  "scripts": {
+    "start": "firebase serve",
+    "deploy": "firebase deploy",
+    "deploy:hosting": "firebase deploy --only hosting",
+    "deploy:firestore": "firebase deploy --only firestore"
+  },
+  "keywords": [
+    "toys",
+    "firebase",
+    "firestore"
+  ],
+  "author": "Mydeen ToyShop",
+  "license": "MIT"
+}
